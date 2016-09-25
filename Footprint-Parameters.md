@@ -64,7 +64,7 @@ These retrieved values are used to construct the footprint according to the part
 ## Parameter Checking
 The footprint wizard parameter values are automatically checked to ensure that the values match the specified units (e.g "three" is *not* a valid integer value). Additionally, extra options such as *min_value* are automatically checked after user data entry.
 
-If there are extra checks that need to be performed after the user enter`s parameter data, this can be performed using the `CheckParam()` function.
+If there are extra checks that need to be performed after the user enters parameter data, this can be performed using the `CheckParam()` function.
 
 When a new value is specified by the user, the `CheckParameters()` function in the wizard script is called. It is here that custom parameter checks can be performed. For example, we shall consider the case where the pad width must be less than the pad length.
 
