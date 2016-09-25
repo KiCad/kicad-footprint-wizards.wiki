@@ -37,7 +37,7 @@ def GetValue(self):
         h = self.parameters["Shape"]["height"])
 ```
 ## GenerateParameterList()
-This function is where the various footprint parameters are defined (see [Footprint Parameters](https://github.com/KiCad/Footprint_Wizards/wiki/Footprint-Parameters). 
+This function is where the various footprint parameters are defined (see [Footprint Parameters](https://github.com/KiCad/Footprint_Wizards/wiki/Footprint-Parameters)). 
 ```
 def GenerateParameterList(self):
     self.AddParam("Shape", "width", self.uMM, 3.75)
