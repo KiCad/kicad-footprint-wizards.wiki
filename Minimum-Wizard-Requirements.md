@@ -24,7 +24,7 @@ def GetName(self):
 The `GetDescription` function returns a long-form description of the wizard which will be displayed in the wizard selection window within KiCad
 ```
 def GetDescription(self):
-    return "Example wizard used to demonstrate how to make a wizard. Will not make a useful footprint"
+    return "Example wizard used to demonstrate how to make a wizard."
 ```
 
 3. **GetValue()**
