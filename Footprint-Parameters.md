@@ -1,13 +1,11 @@
-Each wizard defines a number of footprints which are organised into groups called *Pages*. 
-
-Each parameter has the following properties:
+Each wizard defines a number of parameters which are used to construct the footpring. The parameters are organised into groups called *Pages*, and each parameter has the following properties:
 
 ## Required Parameter Properties
 Required properties *must* be specified for each wizard parameter, and are specified sequentially. 
 * **Page** - The name of the *Page* that the parameter is associated with
 * **Name** - The name of the parameter
 * **Units** - The units of the parameter describe the parameter type
-* **Default** - The default value should be a sensible starting value, which matches the default value(s) for all other footprint parameters. 
+* **Default** - The default value should be a sensible starting value
 
 ## Optional Parameter Properties
 Optional properties may be specified for a particular parameter, and can add further information or functionality to a parameter
