@@ -35,7 +35,7 @@ def GetValue(self):
     return "SimpleBox_{w}x{h}mm".format(
         w = self.parameters["Shape"]["width"],
         h = self.parameters["Shape"]["height"])
-
+```
 4. **GenerateParameterList()**
 This function is where the various footprint parameters are defined (see [Footprint Parameters](https://github.com/KiCad/Footprint_Wizards/wiki/Footprint-Parameters). 
 ```
