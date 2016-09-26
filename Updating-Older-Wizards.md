@@ -31,9 +31,13 @@ New parameter types have been defined, and some have been removed.
 
 ### Remove * Symbols from Parameter Names
 The \* symbol is *no longer used* to differentiate between different types of parameters (this is handled by the new units property). Parameters which were referenced in older scripts with a leading \* symbol will need to have this symbol expunged. 
+
 **Example**
+
 `pads_per_row = pads["*n"] // 4`
+
 becomes
+
 `pads_per_row = pads["n"] // 4`
 
 ### Update CheckParameters Function
