@@ -63,3 +63,13 @@ def CheckParameters(self):
     pass # All checks are already taken care of!
 ```
 The `CheckParameters()` function is sill provided to allow one parameter to be checked against another.
+
+### Update Grid Functions
+The `PutOnGridMM` and `PutOnGridMils` functions have been moved to *pcbnew.py*. Thus:
+```
+self.PutOnGridMM(dim, grid_size)
+```
+becomes
+```
+pcbnew.PutOnGridMM(dim, grid_size)
+```
