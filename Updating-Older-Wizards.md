@@ -42,6 +42,7 @@ becomes
 
 ### Update CheckParameters Function
 The `CheckParameters()` function should no longer contain code for validating a single parameter. The functions `CheckParamInt` and `CheckParamBool` are no longer supported. Instead, these checks are performed automatically for each parameter, if limits (etc) are specified for that parameter.
+
 **Old Code**
 ```
 def GenerateParameterList(self):
