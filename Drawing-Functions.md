@@ -14,4 +14,9 @@ The drawing functions which have distance measurements passed as parameters use 
 
 It is important to note that parameter values (as specified from within the KiCad wizard interface) are *automatically* converted to internal units when accessed in the Python script. The conversion takes into account the units of the given parameter (mm or mils). For example:
 
-`self.draw.SetLineThickness(self.parameters['line']['thickness'])`
+```
+self.AddParam("Line", "thickness", self.uMM, 0.05)
+...
+...
+self.draw.SetLineThickness(self.parameters['Line']['thickness'])
+```
